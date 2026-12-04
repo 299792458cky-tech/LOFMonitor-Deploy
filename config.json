@@ -3,7 +3,9 @@
     "discount_threshold": 10.0,
     "last_alert_date": "2026-12-04",
     "alerted_funds": [
-        "501225"
+        "501225",
+        "501046",
+        "501032"
     ],
     "mode": "ui"
 }
