@@ -1,13 +1,10 @@
 {
     "premium_threshold": 10.0,
     "discount_threshold": 10.0,
-    "last_alert_date": "2026-12-24",
+    "last_alert_date": "2026-12-25",
     "alerted_funds": [
         "161226",
-        "161130",
-        "161128",
-        "501225",
-        "501046"
+        "501225"
     ],
     "mode": "ui"
 }
